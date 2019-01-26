@@ -10,12 +10,14 @@ If you want to persist and rehydrate changes of the state.
 const persistenceKey = 'my_cool_app_persistence'
 ```
 
+
 2. Replace Reducer
 This will save the changes into localstorage.
 
 ```javascript
 // Before
 export const { GlobalStateProvider, dispatch, useGlobalState } = createStore(myReducer, initialState)
+
 
 // After
 const persistentReducer = (state, action) => {
@@ -26,11 +28,13 @@ const persistentReducer = (state, action) => {
 export const { GlobalStateProvider, dispatch, useGlobalState } = createStore(persistentReducer, initialState)
 ```
 
+
 3. Rehydrate on startup
 
 ```javascript
 // Before
 const initialState = { counter: 0 }
+
 
 // After
 const firstState = { counter: 0 }
