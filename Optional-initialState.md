@@ -2,7 +2,7 @@ An application built with typesafe-actions, where the RootState type is deduced 
 
 Therefore the createStore function type has been changed so that it can either be CreateStore or CreateReduxLikeStore. The term "ReduxLikeStore" means that we couldn't just change the default behaviour and say that initialState is not required anymore, because old reducers then might crash if initialState is not supplied. Redux allows to not supply initialState, and it figures out the initialState by running the combined reducers on start.
 
-A naive solution without any for this would be:
+A naive solution without any fix for this problem would be:
 
 ```
 export const { GlobalStateProvider, dispatch, useGlobalState } = createStore<
