@@ -1,4 +1,3 @@
-# Persistence
 If you want to persist and rehydrate changes of the state.
 [Full Example](https://github.com/dai-shi/react-hooks-global-state/tree/master/examples/13_persistence)
 
