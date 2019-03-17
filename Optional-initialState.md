@@ -16,7 +16,8 @@ And it works wonderfully. However, it is a concern that shouldn't need to be the
 So therefore you can now write:
 
 ```
-export const { GlobalStateProvider, dispatch, useGlobalState } = (createStore as CreateReduxLikeStore)<
+export const { GlobalStateProvider, dispatch, useGlobalState } = 
+(createStore as CreateReduxLikeStore)<
   RootState,
   RootActions
 >(reducers, undefined, enhancers);
