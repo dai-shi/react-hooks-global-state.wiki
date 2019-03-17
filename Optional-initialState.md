@@ -5,7 +5,7 @@ Therefore the createStore function type has been changed so that it can either b
 A naive solution without any fix for this problem would be:
 
 ```
-export const { GlobalStateProvider, dispatch, useGlobalState } = createStore<
+export const { dispatch, useGlobalState } = createStore<
   RootState,
   RootActions
 >(reducers, reducers(undefined, { type: undefined}), enhancers);
@@ -16,8 +16,7 @@ And it works wonderfully. However, it is a concern that shouldn't need to be the
 So therefore you can now write:
 
 ```
-export const { GlobalStateProvider, dispatch, useGlobalState } = 
-(createStore as CreateReduxLikeStore)<
+export const { dispatch, useGlobalState } = (createStore as CreateReduxLikeStore)<
   RootState,
   RootActions
 >(reducers, undefined, enhancers);
