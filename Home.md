@@ -2,6 +2,5 @@
 This wiki is to share ideas/tips/use cases in the user community.
 Please feel free to add your contents.
 
-- [[Ideas]]
-- [[Tips]]
-- [[Use cases]]
+- [[Persistence]]
+- [[Optional initialState]]
